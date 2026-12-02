@@ -8,6 +8,8 @@ for  n in f.readlines():
     else:
         ns[n] = 1
 
+f.close()
+
 sorted_ns = sorted(ns, key = lambda x: ns[x])
 
 print(sorted_ns[0:3])
