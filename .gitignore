@@ -1,9 +1,3 @@
-01/input.txt
-02/input.txt
-03/input.txt
-04/input.txt
-.gitignore
-04/input2.txt
-05/input.txt
-06/input.txt
-06/input2.txt
+
+*/input.txt
+*/input2.txt
